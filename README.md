@@ -11,6 +11,13 @@
 
 - **`gang_shoushu_MV_1080p.mp4`：完整影片（1080p，94 MB）**
 
+# 《TIAN TIAN》手書 MV（初版）
+
+4 分 23 秒，彩色手書，配樂：Mili《TIAN TIAN》。**含閃光、快速切換，涉及離世、霸凌與哀悼。** 私人作品，請勿外傳。
+
+- **`TIANTIAN_MV_1080p.mp4`：完整影片（1080p，99 MB）**
+- `TIANTIAN_MV_phone_720p.mp4`：手機版（720p，35 MB）
+
 ## 手機怎麼下載
 1. 用瀏覽器登入 github.com，打開這個頁面。
 2. 點影片檔名。
