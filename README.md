@@ -5,18 +5,19 @@
 - **`taogeshuofa_3D_full_1080p.mp4`：完整影片（5 分 00 秒，1080p，94 MB）**
 - `ending_test_42s.mp4`：之前的結局段試看（第 68–76 鏡，42 秒）
 
-# 《缸》手書 MV
+# 《缸》手書 MV（第二版）
 
 3 分 16 秒，黑白鉛筆手書，配樂：草東沒有派對《缸》。**含閃光、快速切換，涉及離世與哀悼。** 私人作品，請勿外傳。
 
 - **`gang_shoushu_MV_1080p.mp4`：完整影片（1080p，94 MB）**
+- `gang_MV_phone_720p.mp4`：手機版（720p，42 MB）
 
-# 《TIAN TIAN》手書 MV（初版）
+# 《TIAN TIAN》手書 MV（第二版）
 
 4 分 23 秒，彩色手書，配樂：Mili《TIAN TIAN》。**含閃光、快速切換，涉及離世、霸凌與哀悼。** 私人作品，請勿外傳。
 
-- **`TIANTIAN_MV_1080p.mp4`：完整影片（1080p，99 MB）**
-- `TIANTIAN_MV_phone_720p.mp4`：手機版（720p，35 MB）
+- **`TIANTIAN_MV_1080p.mp4`：完整影片（1080p，98 MB）**
+- `TIANTIAN_MV_phone_720p.mp4`：手機版（720p，37 MB）
 
 ## 手機怎麼下載
 1. 用瀏覽器登入 github.com，打開這個頁面。
